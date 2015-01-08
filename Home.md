@@ -1,6 +1,4 @@
-Welcome to the dig-alignment wiki!
-
-Running DIG Oozie workflows
+## Running DIG Oozie workflows
 
 INGEST phase.  In general you probably will only need to do this when a data source is first introduced.  These workflows extract from the database into HDFS avro files.  Most of these depend on the main dataset.  You will be prompted for a dataset parameter when running this, and it works best to use the same one that is embedded into the ingest workflows. All these workflows can be run in parallel, although database throughput may limit.
 * ingest--<DATASET>--ads: populates /user/worker/ingest/<DATASET>
