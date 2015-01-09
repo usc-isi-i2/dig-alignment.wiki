@@ -34,5 +34,7 @@ The HUE interface is at http://karma-dig-service.cloudapp.net:55320/about/
 Amandeep has a set of workflows which use different naming conventions and which are less parameterized.
 
 Sometimes Hue gets confused about permissions.  This can manifest itself as your being unable to run or edit someone else's shared workflow, or getting an error about permissions, especially of Trash folders, when you do so.  Sometimes exiting HUE and relogging in works.  Often you need to log into the cluster and manually adjust the permissions of the folder or file in question, using a command such as 
-sudo -u hdfs hadoop fs -chmod g+rwx /user/hue/oozie/workspaces/<subfolder>
+
+```sudo -u hdfs hadoop fs -chmod -R g+rwx /user/hue/oozie/workspaces/```
+
 In a pinch I have resorted to opening the workflow and copying it field by field into one which I have editing privileges on.  One could imagine that there is a file corresponding to the workflow which could have its permissions adjusted, but my reading suggests instead that the workflows are stored in a database only.
