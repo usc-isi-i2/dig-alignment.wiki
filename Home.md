@@ -24,6 +24,7 @@ COORDINATE phase.  In this context, "coordinate" indicates using reduce to join 
 * coordinate-2015: writes to /user/worker/coordinate/<DATASET>/<TRIAL>
 
 PUBLISH phase.  In this context, "publish" indicates writing data to elasticsearch.
+* create the index dataset-${DATASET}-${TRIAL} in Elastic Search
 * publish-2015: As before, prompts for dataset and trial parameters.  Will write to an ES index resource dataset-${DATASET}-${TRIAL}/page.
 
 Notes:
