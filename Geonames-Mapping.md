@@ -8,17 +8,17 @@ This page documents the mapping of GeoNames to the DIG geospatial ontology
 
 ## Thesauri as SKOS vocabularies
 
-Within the ontology SKOS is used to model controlled vocabularies for countries, languages and place types 
+Within the ontology SKOS is used to model controlled vocabularies for Country Codes, Language codes and Place Types 
 
 W3C published SKOS vocabularies for Country Codes and Language codes at http://www.w3.org/2001/sw/wiki/SKOS/Datasets
 
-Country Codes
-
+**Country Codes**
 As standardized in ISO 3166-1: http://eulersharp.sourceforge.net/2003/03swap/countries#
 
-Language codes
-
+**Language codes**
 As standardized in ISO 639: http://eulersharp.sourceforge.net/2003/03swap/languages# 
+
+A SKOS vocabulary for Place Types will be investigated.
 
 
 
