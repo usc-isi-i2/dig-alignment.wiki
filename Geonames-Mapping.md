@@ -18,6 +18,10 @@ As standardized in ISO 3166-1: http://eulersharp.sourceforge.net/2003/03swap/cou
 **Language codes**
 As standardized in ISO 639: http://eulersharp.sourceforge.net/2003/03swap/languages# 
 
+**Name Types**
+A SKOS vocabulary for Name Types is created
+
+**Place Types**
 A SKOS vocabulary for Place Types will be investigated.
 
 
